@@ -81,7 +81,7 @@
                 </ul>
             </div>
 
-            <form method="POST" action="{{ route('attendance.confirmUpload') }}" class="space-y-3">
+            <form method="POST" action="{{ route('attendance.upload.confirmed') }}" class="space-y-3">
                 @csrf
                 <p class="text-xs text-center text-gray-500 mb-6 px-4">
                     Replacing these will overwrite any manual adjustments or reasons previously saved for these specific entries.

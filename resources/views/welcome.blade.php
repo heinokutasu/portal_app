@@ -34,7 +34,7 @@
             font-family: 'Georgia', serif;
             }
             body {
-            font-family: 'Inter', system-ui, sans-serif;
+            font-family: 'Arial', system-ui, sans-serif;
             }
         </style>
         <!-- END: Custom Typography Styles -->
@@ -80,7 +80,7 @@
                 <div class="inline-flex items-center space-x-2 text-sm text-workspace-text-secondary opacity-50">
                     <span class="font-serif italic text-lg text-workspace-text-main">Home Page</span>
                     <span>•</span>
-                    <span>Workspace Platform</span>
+                    <span>Portal</span>
                 </div>
             </footer>
             <!-- END: Footer Branding -->

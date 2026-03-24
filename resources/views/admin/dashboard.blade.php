@@ -19,7 +19,7 @@
 
             @foreach(auth()->user()->role->modules as $module)
                 <li>
-                    <a href="{{ $module->route }}" style="color:white">
+                    <a href="/{{ $module->route }}" style="color:white">
                         {{ $module->name }}
                     </a>
                 </li>

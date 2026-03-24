@@ -23,18 +23,20 @@ class CheckModuleAccess
             return $next($request);
         }
 
-        // 2. Clean the current path (e.g., "articles")
+        // 2. Clean the current path
         $currentPath = trim($request->path(), '/');
 
-        // 3. Clean all allowed routes from DB (e.g., ["admin/dashboard", "articles"])
+        // 3. Get allowed route prefixes from DB
         $allowedRoutes = $user->role->modules->pluck('route')->map(function($path) {
             return trim($path, '/');
         })->toArray();
 
-        // 4. Check for a match
-        if (!in_array($currentPath, $allowedRoutes)) {
-            // Log or dd here if you want to see the mismatch
-            // dd($currentPath, $allowedRoutes);
+        // 4. Check if current path matches any allowed prefix
+        $isAllowed = collect($allowedRoutes)->contains(function ($route) use ($currentPath) {
+            return $currentPath === $route || str_starts_with($currentPath, $route . '/');
+        });
+
+        if (!$isAllowed) {
             abort(403, "Access Denied for module: " . $currentPath);
         }
 

@@ -93,15 +93,15 @@
     to { transform: rotate(360deg); }
   }
   @keyframes glowPulse {
-    0%   { box-shadow: 0 0 0 3px rgba(126,200,200,.20), 0 0 10px 2px rgba(126,200,200,.08); }
-    50%  { box-shadow: 0 0 0 5px rgba(126,200,200,.28), 0 0 18px 4px rgba(126,200,200,.14); }
-    100% { box-shadow: 0 0 0 3px rgba(126,200,200,.20), 0 0 10px 2px rgba(126,200,200,.08); }
+    0%   { box-shadow: 0 0 0 3px rgba(0,0,0,.10), 0 0 10px 2px rgba(0,0,0,.04); }
+    50%  { box-shadow: 0 0 0 5px rgba(0,0,0,.15), 0 0 18px 4px rgba(0,0,0,.08); }
+    100% { box-shadow: 0 0 0 3px rgba(0,0,0,.10), 0 0 10px 2px rgba(0,0,0,.04); }
   }
   @keyframes borderFlow {
-    0%   { border-color: #a8dede; }
-    40%  { border-color: #6ec4c4; }
-    70%  { border-color: #9ddada; }
-    100% { border-color: #7ec8c8; }
+    0%   { border-color: #555; }
+    40%  { border-color: #222; }
+    70%  { border-color: #777; }
+    100% { border-color: #000; }
   }
   @keyframes iconPop {
     0%   { transform: translateY(-50%) scale(1); }
@@ -114,8 +114,8 @@
     100% { background-position: -200% center; }
   }
   @keyframes btnFloat {
-    0%,100% { transform: translateY(0); box-shadow: 0 4px 14px -4px rgba(107,127,127,.28); }
-    50%      { transform: translateY(-2px); box-shadow: 0 8px 22px -4px rgba(107,127,127,.36); }
+    0%,100% { transform: translateY(0); box-shadow: 0 4px 14px -4px rgba(0,0,0,.30); }
+    50%       { transform: translateY(-2px); box-shadow: 0 8px 22px -4px rgba(0,0,0,.40); }
   }
   @keyframes shake {
     0%,100% { transform:translateX(0); }
@@ -150,7 +150,7 @@
   }
   .field::placeholder { color: #C0BCB6; }
   .field:focus {
-    border-color: #7ec8c8;
+    border-color: #000;
     background: #fff;
     animation: borderFlow .55s ease forwards, glowPulse 2.2s ease-in-out .55s infinite;
   }
@@ -164,7 +164,7 @@
     pointer-events: none; line-height: 0;
   }
   .field-icon svg { stroke: #C0BCB6; transition: stroke .2s ease; }
-  .input-wrap:focus-within .field-icon svg { stroke: #7ec8c8; }
+  .input-wrap:focus-within .field-icon svg { stroke: #000; }
   .input-wrap:focus-within .field-icon { animation: iconPop .4s cubic-bezier(.34,1.56,.64,1) forwards; }
 
   .eye-btn {
@@ -202,7 +202,7 @@
   /* ── Primary button ───────────────── */
   .btn-primary {
     width: 100%; padding: 12px;
-    background: #6b7f7f; color: #fff;
+    background: #000; color: #fff;
     font-size: 13px; font-weight: 600;
     font-family: 'Inter', sans-serif;
     border: none; border-radius: 0; cursor: pointer;
@@ -223,7 +223,7 @@
     transition: opacity .2s ease;
   }
   .btn-primary:hover:not(:disabled) {
-    background: linear-gradient(135deg, #7ec8c8 0%, #5a8e8e 60%, #6b7f7f 100%);
+    background: linear-gradient(135deg, #444 0%, #222 60%, #000 100%);
     animation: btnFloat 1.8s ease-in-out infinite;
   }
   .btn-primary:hover:not(:disabled)::before {
@@ -232,7 +232,7 @@
   }
   .btn-primary:active:not(:disabled) {
     animation: none; transform: scale(.97);
-    box-shadow: 0 2px 8px -2px rgba(107,127,127,.22);
+    box-shadow: 0 2px 8px -2px rgba(0,0,0,.22);
     transition-duration: .08s;
   }
   .btn-primary:disabled { background: #ccc; cursor: not-allowed; }
@@ -255,7 +255,7 @@
     cursor: pointer; flex-shrink: 0; position: relative;
     transition: background .15s ease, border-color .15s ease;
   }
-  .chk:checked { background: #7ec8c8; border-color: #7ec8c8; }
+  .chk:checked { background: #000; border-color: #000; }
   .chk:checked::after {
     content: '';
     position: absolute; top: 1.5px; left: 4.5px;
@@ -281,14 +281,14 @@
   <div class="card-inner">
 
     <div class="reveal d1 flex items-center gap-2.5 mb-8">
-      <div style="width:30px;height:30px;background:#7ec8c8;border-radius:0;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+      <div style="width:30px;height:30px;background:#000;border-radius:0;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 2L2 7l10 5 10-5-10-5z"/>
           <path d="M2 17l10 5 10-5"/>
           <path d="M2 12l10 5 10-5"/>
         </svg>
       </div>
-      <span class="font-serif text-[17px] font-medium tracking-tight" style="color:#4a6e6e">Portal</span>
+      <span class="font-serif text-[17px] font-medium tracking-tight" style="color:#000">Portal</span>
     </div>
 
     <div class="reveal d2 mb-7">

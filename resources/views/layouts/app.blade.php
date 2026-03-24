@@ -285,7 +285,7 @@
                     @csrf
                     <button type="submit"
                             class="w-full py-3.5 text-xs font-bold text-white bg-gray-900 rounded-xl hover:bg-black transition-all active:scale-95">
-                        Yes, Sign Out
+                        Yes, sign me out
                     </button>
                 </form>
                 <button onclick="toggleLogoutModal(false)"
@@ -420,7 +420,7 @@
     {{-- ══════════════════════════════════════
     MAIN CONTENT WRAPPER
     ══════════════════════════════════════ --}}
-    <div class="flex-1 flex flex-col min-h-screen min-w-0">
+    <div class="flex-1 flex flex-col overflow-y-auto min-w-0">
         {{-- Mobile top bar --}}
         <header class="mobile-topbar md:hidden flex items-center gap-3 px-4 py-4 border-b border-border-light bg-white/90 backdrop-blur-sm sticky top-0 z-30">
             <button onclick="openMobileDrawer()"

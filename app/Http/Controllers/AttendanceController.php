@@ -62,7 +62,7 @@ class AttendanceController extends Controller
                 ],
             ]);
 
-            return redirect()->route('attendance.confirmView')
+            return redirect()->route('attendance.upload.confirm')
                 ->with('duplicate_info', [
                     'count'     => $duplicates['count'],
                     'employees' => $duplicates['employees'],

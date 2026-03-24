@@ -97,7 +97,7 @@
                 <span class="section-label text-gray-600">Uploads</span>
             </div>
             <div>
-                <h1 class="font-serif-header text-4xl sm:text-5xl leading-tight">Attendance</h1>
+                <h1 class="font-serif-header text-2xl md:text-3xl leading-tight">Attendance</h1>
                 <p class="text-sm text-gray-400 mt-3">Upload your attendance machine export file to generate a report.</p>
             </div>
         </div>
@@ -138,7 +138,7 @@
                         Accepted: <span class="font-medium text-gray-600">.xls</span> or
                         <span class="font-medium text-gray-600">.xlsx</span> from your attendance machine.
                     </p>
-                    <form action="{{ route('attendance.upload') }}" method="POST"
+                    <form action="{{ route('attendance.upload.store') }}" method="POST"
                         enctype="multipart/form-data"
                         class="mt-5 flex flex-col sm:flex-row gap-3 items-start sm:items-center">
                         @csrf
@@ -230,7 +230,7 @@
                                         </svg>
                                         View
                                     </a>
-                                    <form action="{{ route('attendance.destroy', $upload) }}" method="POST"
+                                    <form action="{{ route('attendance.upload.destroy', $upload) }}" method="POST"
                                         onsubmit="return confirm('Delete this upload and all its data?')">
                                         @csrf
                                         @method('DELETE')

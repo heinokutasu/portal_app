@@ -15,7 +15,7 @@
                     </svg>
                     <span class="section-label text-gray-600">Report</span>
                 </div>
-                <h1 class="text-3xl sm:text-4xl font-serif-header leading-tight">Attendance Report</h1>
+                <h1 class="text-2xl md:text-3xl font-serif-header leading-tight">Attendance Report</h1>
                 <p class="text-[13px] text-gray-400 font-medium mt-2 tracking-wide">
                     {{ $uploadHistory->period_start->format('d M Y') }}
                     <span class="mx-1 text-gray-300">—</span>
@@ -369,8 +369,8 @@
 @endphp
 
 <script>
-const storeRoute  = "{{ route('absent-reason.store') }}";
-const updateRoute = "{{ url('absent-reason') }}"; // will append /{id}
+const storeRoute  = "{{ route('attendance.absent-reason.store') }}";
+const updateRoute = "{{ url('attendance/absent-reason') }}"; // will append /{id}
 const employeePrintData = @json($allPrintData);
 
 function openReasonModal(btn, isEdit) {
